@@ -1,8 +1,28 @@
 
-int count = 86;  // Number of observations in my spreadsheet
+Table waitingData;
+int count;// Number of observations in my spreadsheet
+WaitingMoment[] moments;
+
+// A method that converts waiting time into circle size
+float durationToSize(float minutes) {
+return 10 + minutes * 0.5;
+}
 
 void setup() {
   size(800, 600);
+  waitingData = loadTable("waitingData.csv", "header");
+
+count = waitingData.getRowCount();
+
+println("Total observations: " + count);
+moments = new WaitingMoment[count];
+
+for (int i = 0; i < count; i++) {
+  moments[i] = new WaitingMoment(waitingData.getRow(i));
+}
+
+println("Objects created: " + moments.length);
+println(moments[0].waitingFor);
 }
 
 void draw() {
@@ -29,32 +49,19 @@ void draw() {
   textSize(18);
   text("Data collected: " + count + "/100", 50, 450);
 
-  // Two waiting durations from my spreadsheet
-  float foodWait = 18;
-  float householdWait = 36;
-
-  // Food waiting moment
-  noStroke();
-  fill(230, 150, 80);
-  circle(540, 250, durationToSize(foodWait));
-
-  // Household waiting moment
-  fill(170, 130, 210);
-  circle(680, 250, durationToSize(householdWait));
-
-  // Labels for the circles
-  fill(0);
-  textSize(14);
-  text("Food: 18 min", 495, 320);
-  text("Household: 36 min", 615, 330);
-
   // Explain the visualization
   textSize(14);
-  text("Bigger circles = Longer waits", 450, 390);
-  text("Different colours = Different categories", 450, 415);
-}
+  text("Bigger circles = Longer waits", 50, 510);
+  text("Different colours = Different categories", 50, 535);
+  // Draw the first 6 waiting observations
+// Draw all 100 waiting observations in a grid
+for (int i = 0; i < count; i++) {
+  int col = i % 10;
+  int row = i / 10;
 
-// A method that converts waiting time into circle size
-float durationToSize(float minutes) {
-  return 15 + minutes * 2;
+  float x = 330 + col * 46;
+  float y = 105 + row * 49;
+
+  moments[i].display(x, y);
+}
 }

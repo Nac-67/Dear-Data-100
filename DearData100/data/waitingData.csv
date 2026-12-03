@@ -3,7 +3,7 @@ Date,Time,Waiting For,Category,Duration (min),Waiting Type,Mood (1-5)
 10/10/2026,13:40,Girlfriend to get ready,Social,15,passive,3
 10/10/2026,16:15,Bus to arrive,Transport,9,active,3
 10/10/2026,19:30,Food order to arrive,Food,22,passive,2
-11/10/2026,10:45,Software update to finish,Digital,12,active,3
+11/10/2026,10:45,Software update to finish,Digital,12,passive,3
 11/10/2026,14:20,Girlfriend to arrive,Social,10,active,2
 11/10/2026,18:10,Rice to finish cooking,Food,17,passive,2
 11/10/2026,21:15,Fortnite matchmaking,Digital,4,active,4
@@ -15,18 +15,18 @@ Date,Time,Waiting For,Category,Duration (min),Waiting Type,Mood (1-5)
 13/10/2026,08:54,Creative Coding lecture to begin,University,6,active,2
 13/10/2026,12:52,Creative Coding lab to begin,University,8,active,2
 13/10/2026,14:55,Creative Coding lecture to begin,University,5,active,3
-13/10/2026,16:20,Girlfriend to get ready,Social,12,active,3
+13/10/2026,16:20,Girlfriend to get ready,Social,12,passive,3
 13/10/2026,19:15,Rice to finish cooking,Food,18,passive,2
 14/10/2026,09:40,Laptop software update,Digital,11,passive,3
 14/10/2026,10:20,Food to finish cooking,Food,14,passive,2
-14/10/2026,10:50,University success lecture,University,8,active,2
-15/10/2026,12:54,Waiting For creative coding class to start,University,6,active,1
-15/10/2026,13:50,Waiting For programming in java class to start,University,10,active,2
-16/10/2026,14:40,waiting for rice to cook,Food,50,passive,3
-16/10/2026,15:30,waiting for clothes to wash in washing machine,Household,36,passive,2
-16/10/2026,15:50,waiting for clothes to dry in the dryer,Household,25,passive,2
+14/10/2026,10:50,University Success lecture to begin,University,8,active,2
+15/10/2026,12:54,Creative Coding class to begin,University,6,active,1
+15/10/2026,13:50,Programming in Java class to begin,University,10,active,2
+16/10/2026,14:40,Rice to finish cooking,Food,50,passive,3
+16/10/2026,15:30,Clothes to finish washing,Household,36,passive,2
+16/10/2026,15:50,Clothes to finish drying,Household,25,passive,2
 17/10/2026,11:35,Rice to finish cooking,Food,18,passive,2
-17/10/2026,14:20,Girlfriend to get ready,Social,12,active,3
+17/10/2026,14:20,Girlfriend to get ready,Social,12,passive,3
 17/10/2026,16:45,Bus to arrive,Transport,8,active,3
 17/10/2026,19:10,Food order to arrive,Food,24,passive,2
 18/10/2026,10:40,Clothes to finish washing,Household,35,passive,2
@@ -41,7 +41,7 @@ Date,Time,Waiting For,Category,Duration (min),Waiting Type,Mood (1-5)
 20/10/2026,08:50,Databases lecture to begin,University,10,active,2
 20/10/2026,12:50,Databases tutorial to begin,University,10,active,2
 20/10/2026,14:35,Train to arrive,Transport,7,active,3
-20/10/2026,17:20,Girlfriend to get ready,Social,14,active,3
+20/10/2026,17:20,Girlfriend to get ready,Social,14,passive,3
 20/10/2026,19:40,Food to finish cooking,Food,20,passive,2
 21/10/2026,10:50,University Success lecture to begin,University,10,active,2
 21/10/2026,12:15,Bus to arrive,Transport,8,active,3
@@ -49,13 +49,13 @@ Date,Time,Waiting For,Category,Duration (min),Waiting Type,Mood (1-5)
 21/10/2026,20:15,Software update to finish,Digital,12,passive,3
 22/10/2026,12:25,Food order to arrive,Food,22,passive,2
 22/10/2026,15:40,Clothes to finish drying,Household,28,passive,2
-22/10/2026,17:15,Girlfriend to get ready,Social,15,active,3
+22/10/2026,17:15,Girlfriend to get ready,Social,15,passive,3
 22/10/2026,19:30,Train to arrive,Transport,6,active,3
 23/10/2026,09:50,Creative Coding lab to begin,University,10,active,3
 23/10/2026,11:25,Bus to arrive,Transport,8,active,2
 23/10/2026,18:40,Food order to arrive,Food,28,passive,3
 24/10/2026,10:45,Clothes to finish washing,Household,38,passive,3
-24/10/2026,12:30,Girlfriend to get ready,Social,17,active,2
+24/10/2026,12:30,Girlfriend to get ready,Social,17,passive,2
 24/10/2026,18:15,Food order to arrive ,Food,26,passive,4
 24/10/2026,22:10,Fortnite matchmaking,Digital,5,active,3
 25/10/2026,11:20,Rice to finish cooking,Food,18,passive,3
@@ -72,16 +72,30 @@ Date,Time,Waiting For,Category,Duration (min),Waiting Type,Mood (1-5)
 28/10/2026,12:15,Bus to arrive,Transport,9,active,2
 28/10/2026,19:30,Rice to finish cooking,Food,17,passive,3
 29/10/2026,12:30,Lunch to finish cooking,Food,21,passive,3
-29/10/2026,17:45,Girlfriend to get ready,Social,18,active,2
+29/10/2026,17:45,Girlfriend to get ready,Social,18,passive,2
 29/10/2026,21:10,Fortnite matchmaking,Digital,4,active,4
 30/10/2026,09:50,Creative Coding lab to begin,University,10,active,3
 30/10/2026,17:25,Chicken to finish cooking,Food,24,passive,3
-30/10/2026,20:40,Girlfriend to get ready,Social,16,active,2
+30/10/2026,20:40,Girlfriend to get ready,Social,16,passive,2
 30/10/2026,22:15,Train to arrive,Transport,11,active,4
 31/10/2026,11:45,Breakfast to finish cooking,Food,15,passive,4
 31/10/2026,16:20,Food delivery to arrive,Food,29,passive,2
-31/10/2026,19:35,Girlfriend to get ready,Social,14,active,3
+31/10/2026,19:35,Girlfriend to get ready,Social,14,passive,3
 31/10/2026,22:25,Train to arrive,Transport,8,active,4
 01/11/2026,09:20,Breakfast to finish cooking,Food,12,passive,4
-01/11/2026,10:40,Girlfriend to get ready,Social,17,active,3
+01/11/2026,10:40,Girlfriend to get ready,Social,17,passive,3
 01/11/2026,11:45,Train to arrive,Transport,9,active,3
+02/11/2026,08:50,Maths lecture to begin,University,10,active,3
+02/11/2026,12:50,Maths tutorial to begin,University,10,active,3
+02/11/2026,14:50,Creative Coding lecture to begin,University,10,active,4
+02/11/2026,17:20,Train to arrive,Transport,8,active,2
+03/11/2026,08:52,Databases lecture to begin,University,8,active,3
+03/11/2026,12:50,Databases tutorial to begin,University,10,active,3
+03/11/2026,15:30,Lunch to finish cooking,Food,18,passive,3
+04/11/2026,10:50,University Success lecture to begin,University,10,active,3
+04/11/2026,18:30,Girlfriend to get ready,Social,15,passive,2
+05/11/2026,09:50,Systems Architecture lecture to begin,University,10,active,3
+05/11/2026,21:15,Fortnite matchmaking,Digital,5,active,4
+06/11/2026,09:50,Creative Coding lab to begin,University,10,active,3
+06/11/2026,12:50,Systems Architecture tutorial to begin,University,10,active,4
+06/11/2026,19:15,Dinner to finish cooking,Food,24,passive,3

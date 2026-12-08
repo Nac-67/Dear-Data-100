@@ -33,6 +33,22 @@ if (category.equals("Food")) {
 } else if (category.equals("University")) {
   fill(100, 190, 140);
 }
-circle(x, y, durationToSize(duration));
+
+    // active waits have a border, passive ones dont
+    if (waitingType.equals("active")) {
+      stroke(60);
+      strokeWeight(1.5);
+    } else {
+      noStroke();
+    }
+
+    circle(x, y, durationToSize(duration));
+    noStroke();
   }
+  
+boolean isMouseOver(float x, float y) {
+  float radius = durationToSize(duration) / 2;
+  return dist(mouseX, mouseY, x, y) < radius;
+}
+
 }

@@ -2,6 +2,7 @@ Table waitingData;
 int count;// Number of observations in my spreadsheet
 WaitingMoment[] moments;
 PFont myFont;
+PFont simpleFont; // font for the hover panel and explanation
 // use the waiting time to work out the circle size
 float durationToSize(float minutes) {
 return 10 + minutes * 0.5;
@@ -10,6 +11,7 @@ return 10 + minutes * 0.5;
 void setup() {
 size(1000, 700);
 myFont = createFont("Georgia", 18);
+simpleFont = createFont("Arial", 14);
 waitingData = loadTable("waitingData.csv", "header");
 
 count = waitingData.getRowCount();
@@ -82,7 +84,8 @@ text("Data collected: " + count + "/100", 50, 450);
 
 // explain what the circles mean
 pushStyle(); // save my current text and colour settings
-
+// use a simpler font for the waiting details
+textFont(simpleFont);
 fill(110);
 textSize(13);
 textAlign(CENTER);
@@ -136,20 +139,19 @@ for (int i = 0; i < count; i++) {
       textSize(13);
       text("Date: " + moments[i].date + "   Time: " + moments[i].time, 55, 552);
       text("Duration: " + moments[i].duration + " min   Type: " + moments[i].waitingType, 55, 571);
-
-      // show the mood using 5 blocks
+    
+      // mood bar gets longer depending on my mood
+      fill(40, 42, 46);
       text("Mood:", 55, 594);
 
-      for (int m = 1; m <= 5; m++) {
+      // background of the bar
+      fill(230);
+      rect(120, 584, 150, 12, 3);
 
-        if (m <= moments[i].mood) {
-          fill(220 - m * 32);
-        } else {
-          fill(230);
-        }
-
-        rect(120 + (m - 1) * 30, 584, 24, 12, 3);
-      }
+      // longer bar means higher mood
+      fill(100);
+      rect(120, 584, moments[i].mood * 30, 12, 3);
+    
 
       fill(40, 42, 46);
       text(moments[i].mood + "/5", 280, 594);
